@@ -13,3 +13,5 @@ Written on 27 December 2026, 13:01, before any threshold or power was computed. 
 Permutations keep the four bandwidth labels of an application together. **Power:** 2,000 draws of K applications with replacement from 32, one random instance each, each predicted with the threshold chosen on the other 31. **False passes:** the same with label vectors permuted among the drawn applications. A draw without positives does not pass.
 
 **Addition, 13:06:** K = 18 (taskvine-dv3 added); K = 17 became a sensitivity case. Procedure and criteria unchanged. T1 was selected.
+
+**Addition, version 1.1:** taskvine-dv3 excluded, K = 17 again. T1 still has power 0.962 and false-pass rate 0.018. Procedure and criteria unchanged.

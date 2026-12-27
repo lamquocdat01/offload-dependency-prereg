@@ -11,4 +11,3 @@ Fixed before the confirmation set was opened. None changes a hypothesis, thresho
 8. **Sensitivity runs** use 3-tier, F1, L0 against L1 and the locked threshold. With unequal links, `ccrE` uses the uplink.
 9. **RQ3** (development data): mean = mean edge bytes / mean runtime; median = median edge bytes / median runtime; total = all edge bytes / total runtime. Each is used (i) to scale every instance to CCR 0.2, 1 and 5 and (ii) as a predictor at fixed bandwidth. Split comparison: five random folds against leave-one-application-out.
 10. Any analysis not listed in PREREG.md or here is labelled exploratory.
-11. **taskvine-dv3 is expected to be missing** (no task runtimes in the log; see CONVERSION.md).

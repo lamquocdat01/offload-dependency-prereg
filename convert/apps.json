@@ -16,12 +16,14 @@
   "sebs-vid": {"kind": "sebs", "record": "14907321", "bench": "650.vid", "file": "650.vid/aws/2024/warm_2048.csv", "request": "010406cc", "n_tasks": 4, "domain": "other"},
   "topmed-alignment": {"kind": "cwlprov", "record": "2632836", "n_tasks": 20, "domain": "biomedical"},
   "topmed-rnaseq": {"kind": "cwlprov", "record": "2838898", "n_tasks": 7, "domain": "biomedical"},
-  "tissue-tumor": {"kind": "rocrate", "record": "7911906", "n_tasks": 3, "domain": "biomedical"},
-  "taskvine-dv3": {"kind": "taskvine", "record": "12583626", "logs": "paper_figures/figure_14_scaling/dv3_large_logs/dv3_D2D3_10w_12c_tv_fcs/logs/", "n_tasks": 17523, "domain": "other"}
+  "tissue-tumor": {"kind": "rocrate", "record": "7911906", "n_tasks": 3, "domain": "biomedical"}
  },
  "sensitivity_only": {
   "oncoanalyser": {"kind": "nfcore", "run": "work-20362dbcb24f8625e3266c3da0a811a3795e1c69", "domain": "biomedical"},
   "scdownstream": {"kind": "nfcore", "run": "work-dc51efc6a6090fef66d8ac71ab08dcdf731f84f1", "domain": "biomedical"},
   "diseasemodulediscovery": {"kind": "nfcore", "run": "work-1339a75b2bc07e89c6672cd5e4fbe4b9be0438b9", "domain": "biomedical"}
+ },
+ "excluded": {
+  "taskvine-dv3": {"kind": "taskvine", "record": "12583626", "logs": "paper_figures/figure_14_scaling/dv3_large_logs/dv3_D2D3_10w_12c_tv_fcs/logs/", "n_tasks": 17523, "domain": "other"}
  }
 }

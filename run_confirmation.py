@@ -64,7 +64,7 @@ def main():
     dd = d[d.app.isin(A)]; res["tail"] = [dict(plat=pl, mbps=int(m), compare=c, family=f, share_ge5=float((h[f"{c}_{f}"] >= .05).mean()), median=float(h[f"{c}_{f}"].median()), q90=float(h[f"{c}_{f}"].quantile(.9))) for (pl, m), h in dd.groupby(["plat", "mbps"]) for c in ("rM_L0", "rM_L0star", "rL1_L2") for f in Q.FAMS]
     e = D["energy"]; e = e[e.app.isin(A)]; res["energy"] = [dict(plat=pl, mbps=int(m), power=s, compare=c, mean=float(h[c].mean()), median=float(h[c].median()), saves=int((h[c] < -1e-6).sum()), costs=int((h[c] > 1e-6).sum())) for (pl, m, s), h in e.groupby(["plat", "mbps", "power"]) for c in ("dE_L0", "dE_L0star")]
     # --- sensitivity
-    n = sh.n_tasks; sub = {"with three near-complete applications": A + [x for x in extra if x in set(d.app)], "without applications under 10 tasks": [x for x in A if n[x] >= 10], "without taskvine-dv3": [x for x in A if x != "taskvine-dv3"], "biomedical only": [x for x in A if conf[x].get("domain") == "biomedical"], "other domains only": [x for x in A if conf[x].get("domain") != "biomedical"]}
+    n = sh.n_tasks; sub = {"with three near-complete applications": A + [x for x in extra if x in set(d.app)], "without applications under 10 tasks": [x for x in A if n[x] >= 10], "biomedical only": [x for x in A if conf[x].get("domain") == "biomedical"], "other domains only": [x for x in A if conf[x].get("domain") != "biomedical"]}
     z = {}
     def rec(name, t, q, i100=2): z[name] = dict(P1_count=int(t[:, i100].sum()) if i100 is not None else None, **S.screen_test(t, q))
     for name, B in sub.items():

@@ -1,6 +1,6 @@
 # When Can Edge Offloading Ignore Task Dependencies? Pre-registration
 
-**Status:** locked on 27 December 2026, 17:11 (UTC+7) by SHA-256 hashes and a git commit made before the confirmation set was opened. Not deposited in any registry. Every threshold below comes from the development set; no byte, runtime, index or makespan statistic has been computed on the confirmation set. File names refer to the project folder `P1\`.
+**Status:** version 1.1, locked on 27 December 2026, 17:44 (UTC+7) by SHA-256 hashes and a git commit made before the confirmation set was opened. It replaces version 1.0 (same day, 17:11, commit e1325de); Section 9 gives the reason. Not deposited in any registry. Every threshold below comes from the development set; no byte, runtime, index or makespan statistic has been computed on the confirmation set. File names refer to the project folder `P1\`.
 
 ## 1. Questions
 - **RQ1.** How often, and by how much, does treating dependent tasks as independent (level L0) lengthen the makespan, and what does it cost in device energy?
@@ -10,7 +10,7 @@
 ## 2. Hypotheses
 **Primary, tested in this fixed order at one-sided α = 0.05; P2 is tested only if P1 passes.**
 
-- **P1 (a tail exists).** On the 3-tier platform at 100 Mbps with policy family F1, more than 10 % of unseen applications lose at least 5 % makespan under L0. *Pass:* at least 5 of 18 applications (exact binomial, P = 0.028 under a 10 % rate). Development rate: 49.7 % (`results\dev_tail.csv`).
+- **P1 (a tail exists).** On the 3-tier platform at 100 Mbps with policy family F1, more than 10 % of unseen applications lose at least 5 % makespan under L0. *Pass:* at least 5 of 17 applications (exact binomial, P = 0.022 under a 10 % rate). Development rate: 49.7 % (`results\dev_tail.csv`).
 - **P2 (the screen works).** On the 3-tier platform with F1, pooling four bandwidths, the locked rule "`ccrE` < τ ⇒ dependencies can be ignored" separates unseen applications. *Pass, all three:* (a) permutation p ≤ 0.05 for J = sensitivity + specificity − 1; (b) miss rate ≤ 20 %; (c) specificity ≥ 50 %.
 
 **Secondary (Holm-corrected within the group; never used to rescue a failed primary).**
@@ -23,7 +23,7 @@
 ## 3. Data
 **Development:** 366 instances of 32 applications, WfInstances commit b7f6dff7.
 
-**Confirmation: 18 applications, one instance each.**
+**Confirmation: 17 applications, one instance each.**
 
 | Application | Run | Application | Run |
 |---|---|---|---|
@@ -35,15 +35,15 @@
 | nascent | dev-dc2d8b5 | topmed-alignment | Zenodo 2632836 |
 | pacvar | work-41a757129a8772947cd2c783fcd6724e0e49a39f | topmed-rnaseq | Zenodo 2838898 |
 | **sebs-ml** | Zenodo 14907321, AWS 2024 warm_1024, request 002ac349 | tissue-tumor | Zenodo 7911906 |
-| **sebs-vid** | Zenodo 14907321, AWS 2024 warm_2048, request 010406cc | **taskvine-dv3** | Zenodo 12583626, dv3_D2D3_10w_12c_tv_fcs |
+| **sebs-vid** | Zenodo 14907321, AWS 2024 warm_2048, request 010406cc | | |
 
-The first twelve names without a Zenodo record are nf-core runs from the public nf-core-awsmegatests bucket. Bold: not biomedical (machine learning, video, high-energy physics). Selection used structure only: bytes on every file-carrying edge, a runtime for every task, edges for every task, and an application absent from the development set (`results\new_data_p1.csv`).
+The first twelve names without a Zenodo record are nf-core runs from the public nf-core-awsmegatests bucket. Bold: not biomedical (machine learning, video); there are two, with 3 and 4 tasks. Selection used structure only: bytes on every file-carrying edge, a runtime with a real value for every task, edges for every task, and an application absent from the development set (`results\new_data_p1.csv`). Real value means: non-negative, below 30 days, not the same for all tasks, and zero only in processes whose clock counts whole seconds. All 17 applications and the three sensitivity applications pass this check, which prints true or false only (`convert/check_values.py`).
 
-**Task counts (structure only):** abotyper 137, deepmutscan 35, magmap 61, metaboigniter 257, metatdenovo 108, nascent 137, pacvar 11, phyloplace 8, pixelator 30, proteinfamilies 239, spatialvi 36, taxmarker 25, sebs-ml 3, sebs-vid 4, topmed-alignment 20, topmed-rnaseq 7, tissue-tumor 3, taskvine-dv3 17,523. The smallest development instance has 11 tasks, so five applications (sebs-ml, sebs-vid, tissue-tumor, topmed-rnaseq, phyloplace) lie outside the range on which the rule was developed.
+**Task counts (structure only):** abotyper 137, deepmutscan 35, magmap 61, metaboigniter 257, metatdenovo 108, nascent 137, pacvar 11, phyloplace 8, pixelator 30, proteinfamilies 239, spatialvi 36, taxmarker 25, sebs-ml 3, sebs-vid 4, topmed-alignment 20, topmed-rnaseq 7 and tissue-tumor 3. The smallest development instance has 11 tasks, so five applications (sebs-ml, sebs-vid, tissue-tumor, topmed-rnaseq, phyloplace) lie outside the range on which the rule was developed.
 
 **Sensitivity only:** oncoanalyser, scdownstream, diseasemodulediscovery (some runtimes missing).
-**Excluded:** ampliseq, because one task's runtime was seen by accident during P0; one of its edges also lacks bytes.
-**Known gaps:** sebs-vid passes its last results as inline JSON of unrecorded size (set to 0, as for control edges). taskvine-dv3 does not record the size of its ROOT inputs (set to 0). sebs-ml, sebs-vid and tissue-tumor have 3 or 4 tasks. The bucket states no licence.
+**Excluded:** ampliseq, because one task's runtime was seen by accident during P0; one of its edges also lacks bytes. taskvine-dv3 (high-energy physics, Zenodo 12583626), because its log gives a start time of 0 for every task, so no task runtime exists, and the first recorded size of every temporary file is the same placeholder. The fault was found while testing the converter, before the set was opened. It is not replaced.
+**Known gaps:** sebs-vid passes its last results as inline JSON of unrecorded size (set to 0, as for control edges). sebs-ml, sebs-vid and tissue-tumor have 3 or 4 tasks. The bucket states no licence.
 
 **Conversion.** The converter to WfFormat will be written and tested on structure alone and hashed together with this document, before the set is opened. An instance that fails conversion counts as missing and is reported; it is not replaced.
 
@@ -78,11 +78,11 @@ Development AUC, one vote per application, 95 % application bootstrap (3-tier, F
 
 `ccrE` and CCR_eff are indistinguishable here, and `idxM` has the higher point estimate. `ccrE` stays primary because it was fixed at CP0 and is the simplest.
 
-**Power of P2** (2,000 draws of 18 applications with replacement, one random instance each, held-out τ; `results\power.csv`): 0.968; false-pass rate with permuted labels 0.018. 
-- Threshold learned only from applications that were not drawn: 0.888.
-- 2-tier platform (secondary, S1): 0.804.
+**Power of P2** (2,000 draws of 17 applications with replacement, one random instance each, held-out τ; `results\power.csv`): 0.962; false-pass rate with permuted labels 0.018. 
+- Threshold learned only from applications that were not drawn: 0.878 (`logs\k17\power_k17.csv`).
+- 2-tier platform (secondary, S1): 0.766, below 0.80.
 
-If a quarter of the applications carry another application's labels: 0.766 (`results\power_stress.csv`, added after the main power result). **P1:** 0.984 at the development rate.
+If a quarter of the applications carry another application's labels: 0.739 (`logs\k17\power_stress.log`, added after the main power result). **P1:** 0.974 at the development rate.
 
 ## 7. Analysis
 1. Hash and lock this file, the code and the converter. Rerun the development set with the locked code.
@@ -91,7 +91,7 @@ If a quarter of the applications carry another application's labels: 0.766 (`res
 4. DAG-shape model: random forest (200 trees, minimum leaf 5, seed 0) trained on all development data.
 5. RQ3 uses development data only: CCR normalised by mean, median or total; random against application-wise splits.
 
-**Sensitivity (none can change a primary verdict):** 1 Gbps; downlink 497 Mbps with uplink 52 Mbps; cloud–cloud at 1 Gbps; L0 using the largest input instead of the sum; loss thresholds of 2 % and 10 %; power settings E0–E3 with extra transmit power of 0, 0.5 and 1.26 W; adding the three near-complete applications; dropping applications with fewer than 10 tasks; dropping taskvine-dv3; biomedical and other applications separately.
+**Sensitivity (none can change a primary verdict):** 1 Gbps; downlink 497 Mbps with uplink 52 Mbps; cloud–cloud at 1 Gbps; L0 using the largest input instead of the sum; loss thresholds of 2 % and 10 %; power settings E0–E3 with extra transmit power of 0, 0.5 and 1.26 W; adding the three near-complete applications; dropping applications with fewer than 10 tasks; biomedical and other applications separately.
 
 ## 8. What counts as negative
 - **P1 fails:** we report that ignoring dependencies rarely matters on unseen workflows, and P2 becomes descriptive.
@@ -109,5 +109,9 @@ Deviations will be listed with date and reason. The paper will report the result
 | Check, 25 Dec | Development set: same instances at 10 Mbps, 100 Mbps, 1 Gbps; `ccrE` and `idxM` were devised on these data |
 | P0, 27 Dec | Development set: replication. Confirmation candidates: structure only, **except one ampliseq task's runtime, printed by accident** |
 | P1, 27 Dec | Development set: r_M for two families on the full grid, AUC, τ, power. New confirmation sources: structure, coverage counts and byte-conservation checks (true/false only). taskvine-dv3 was added after a first power run with 17 applications (0.963), which had already passed |
+| P2, 27 Dec, before opening | Converter tests on structure and true/false value checks on all candidates. They showed that the taskvine-dv3 log holds no runtimes and placeholder sizes. Version 1.0 had been locked with this application counted as missing; version 1.1 excludes it, sets K = 17 and states the value check. τ, the P2 criterion and the simulator are unchanged. No value of the 17 applications was printed |
 
 The SeBS-Flow source code was read to establish the edges. It states the array dimensions of the sebs-ml data set, so the size of that edge could be inferred; it was not computed. File sizes of ROOT inputs in the taskvine-dv3 package (a different, scaled-down run) appeared in a directory listing.
+
+## 10. Limits
+Claims are made for biomedical workflows only. The two other applications are too few and too small to support a wider claim; they stay in the primary analysis and are also reported separately. Results come from simulation, with one recorded run per confirmation application.
