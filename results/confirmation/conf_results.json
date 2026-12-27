@@ -1,0 +1,2551 @@
+{
+ "applications": 17,
+ "run": 17,
+ "missing": {},
+ "conversion": {
+  "abotyper": {
+   "edges": 239,
+   "tasks": 137
+  },
+  "deepmutscan": {
+   "edges": 89,
+   "tasks": 35
+  },
+  "magmap": {
+   "tasks_without_declared_outputs": 1,
+   "edges": 107,
+   "tasks": 61,
+   "isolated_tasks": 4
+  },
+  "metaboigniter": {
+   "edges": 671,
+   "tasks": 257,
+   "isolated_tasks": 1
+  },
+  "metatdenovo": {
+   "edges": 228,
+   "tasks": 108
+  },
+  "nascent": {
+   "edges": 281,
+   "tasks": 137
+  },
+  "pacvar": {
+   "edges": 17,
+   "tasks": 11,
+   "isolated_tasks": 1
+  },
+  "phyloplace": {
+   "edges": 8,
+   "tasks": 8,
+   "isolated_tasks": 1
+  },
+  "pixelator": {
+   "edges": 54,
+   "tasks": 30,
+   "isolated_tasks": 1
+  },
+  "proteinfamilies": {
+   "edges": 472,
+   "tasks": 239,
+   "isolated_tasks": 3
+  },
+  "spatialvi": {
+   "edges": 41,
+   "tasks": 36
+  },
+  "taxmarker": {
+   "edges": 30,
+   "tasks": 25,
+   "isolated_tasks": 1
+  },
+  "sebs-ml": {
+   "edges": 2,
+   "tasks": 3
+  },
+  "sebs-vid": {
+   "edges": 4,
+   "tasks": 4
+  },
+  "topmed-alignment": {
+   "edges": 27,
+   "tasks": 20
+  },
+  "topmed-rnaseq": {
+   "edges": 6,
+   "tasks": 7
+  },
+  "tissue-tumor": {
+   "edges": 2,
+   "tasks": 3
+  },
+  "oncoanalyser": {
+   "attempts_dropped": 12,
+   "edges": 152,
+   "tasks": 56
+  },
+  "scdownstream": {
+   "attempts_dropped": 23,
+   "edges": 128,
+   "tasks": 104,
+   "isolated_tasks": 2
+  },
+  "diseasemodulediscovery": {
+   "attempts_dropped": 2,
+   "edges": 1147,
+   "tasks": 552
+  }
+ },
+ "task_count_mismatch": [],
+ "P1": {
+  "count": 8,
+  "n": 17,
+  "binomial_p": 0.00010564635687310007,
+  "ci": [
+   0.23529411764705882,
+   0.7058823529411765
+  ],
+  "pass": true
+ },
+ "P2": {
+  "n_apps": 17,
+  "positives": 31,
+  "negatives": 37,
+  "miss": 0.06451612903225806,
+  "specificity": 0.5405405405405406,
+  "J": 0.4760244115082825,
+  "perm_p": 0.0016,
+  "miss_lo": 0.0,
+  "miss_hi": 0.21428571428571427,
+  "specificity_lo": 0.3333333333333333,
+  "specificity_hi": 0.7021276595744681,
+  "J_lo": 0.27142857142857146,
+  "J_hi": 0.6511627906976745,
+  "a_perm": true,
+  "b_miss": true,
+  "c_spec": true,
+  "pass": true,
+  "status": "tested"
+ },
+ "secondary": {
+  "S1 F2": {
+   "n_apps": 17,
+   "positives": 30,
+   "negatives": 38,
+   "miss": 0.03333333333333333,
+   "specificity": 0.5,
+   "J": 0.4666666666666667,
+   "perm_p": 0.0004,
+   "miss_lo": 0.0,
+   "miss_hi": 0.10714285714285714,
+   "specificity_lo": 0.3,
+   "specificity_hi": 0.6666666666666666,
+   "J_lo": 0.27469744024091847,
+   "J_hi": 0.632183908045977,
+   "a_perm": true,
+   "b_miss": true,
+   "c_spec": true,
+   "pass": true,
+   "holm_p": 0.0024000000000000002
+  },
+  "S1 L0star": {
+   "n_apps": 17,
+   "positives": 41,
+   "negatives": 27,
+   "miss": 0.04878048780487805,
+   "specificity": 0.4074074074074074,
+   "J": 0.35862691960252935,
+   "perm_p": 0.0005,
+   "miss_lo": 0.0,
+   "miss_hi": 0.11904761904761904,
+   "specificity_lo": 0.19047619047619047,
+   "specificity_hi": 0.6153846153846154,
+   "J_lo": 0.12803508771929828,
+   "J_hi": 0.5806451612903226,
+   "a_perm": true,
+   "b_miss": true,
+   "c_spec": false,
+   "pass": false,
+   "holm_p": 0.0025
+  },
+  "S1 2T": {
+   "n_apps": 17,
+   "positives": 25,
+   "negatives": 43,
+   "miss": 0.12,
+   "specificity": 0.6511627906976745,
+   "J": 0.5311627906976745,
+   "perm_p": 0.0009,
+   "miss_lo": 0.0,
+   "miss_hi": 0.3181818181818182,
+   "specificity_lo": 0.42105263157894735,
+   "specificity_hi": 0.8372250157133876,
+   "J_lo": 0.27912918819685145,
+   "J_hi": 0.7561053783614758,
+   "a_perm": true,
+   "b_miss": true,
+   "c_spec": true,
+   "pass": true,
+   "holm_p": 0.0036
+  },
+  "S2 ccrE - ccrEff": {
+   "diff": -0.0009108946608946678,
+   "ci": [
+    -0.00811288537851046,
+    0.0021645021645021467
+   ],
+   "p": 1.0,
+   "holm_p": 1.0
+  },
+  "S2 ccrE - idxM": {
+   "diff": -0.02233946608946613,
+   "ci": [
+    -0.12103986291486284,
+    0.06002976190476188
+   ],
+   "p": 0.6187381261873812,
+   "holm_p": 1.0
+  },
+  "S2 ccrE - shapeRF": {
+   "diff": 0.5294101731601731,
+   "ci": [
+    0.3330324710012209,
+    0.713529664779665
+   ],
+   "p": 0.00019998000199980003,
+   "holm_p": 0.0013998600139986002
+  },
+  "S3 CCR_eff": {
+   "n_apps": 17,
+   "positives": 31,
+   "negatives": 37,
+   "miss": 0.03225806451612903,
+   "specificity": 0.4864864864864865,
+   "J": 0.4542284219703575,
+   "perm_p": 0.001,
+   "miss_lo": 0.0,
+   "miss_hi": 0.10714285714285714,
+   "specificity_lo": 0.2727272727272727,
+   "specificity_hi": 0.6666666666666666,
+   "J_lo": 0.24672944528339413,
+   "J_hi": 0.6284722222222222,
+   "a_perm": true,
+   "b_miss": true,
+   "c_spec": false,
+   "pass": false,
+   "holm_p": 0.0036
+  },
+  "S3 idxM": {
+   "n_apps": 17,
+   "positives": 31,
+   "negatives": 37,
+   "miss": 0.03225806451612903,
+   "specificity": 0.8108108108108109,
+   "J": 0.7785527462946819,
+   "perm_p": 0.0001,
+   "miss_lo": 0.0,
+   "miss_hi": 0.0967741935483871,
+   "specificity_lo": 0.6129032258064516,
+   "specificity_hi": 0.9375,
+   "J_lo": 0.5808454571387819,
+   "J_hi": 0.9130434782608695,
+   "a_perm": true,
+   "b_miss": true,
+   "c_spec": true,
+   "pass": true,
+   "holm_p": 0.0008
+  }
+ },
+ "auc": {
+  "ccrE": {
+   "per_bandwidth": {
+    "10": 0.7714285714285715,
+    "50": 0.9696969696969697,
+    "100": 0.9305555555555556,
+    "500": 0.9666666666666667
+   },
+   "mean": 0.9095869408369408,
+   "ci": [
+    0.7978160034410035,
+    0.9857142857142858
+   ]
+  },
+  "ccrEff": {
+   "per_bandwidth": {
+    "10": 0.7571428571428571,
+    "50": 0.9848484848484849,
+    "100": 0.9166666666666666,
+    "500": 0.9833333333333334
+   },
+   "mean": 0.9104978354978355,
+   "ci": [
+    0.8017805111555112,
+    0.9857142857142858
+   ]
+  },
+  "idxM": {
+   "per_bandwidth": {
+    "10": 0.9428571428571428,
+    "50": 0.9848484848484849,
+    "100": 0.9166666666666666,
+    "500": 0.8833333333333333
+   },
+   "mean": 0.9319264069264069,
+   "ci": [
+    0.8586548520923523,
+    0.9962121212121212
+   ]
+  },
+  "shapeRF": {
+   "per_bandwidth": {
+    "10": 0.35,
+    "50": 0.5151515151515151,
+    "100": 0.3888888888888889,
+    "500": 0.26666666666666666
+   },
+   "mean": 0.38017676767676767,
+   "ci": [
+    0.20485592532467534,
+    0.5690053696303696
+   ]
+  }
+ },
+ "tail": [
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "compare": "rM_L0",
+   "family": "F1",
+   "share_ge5": 0.4117647058823529,
+   "median": 0.0,
+   "q90": 1.5561946623572824
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "compare": "rM_L0",
+   "family": "F2",
+   "share_ge5": 0.35294117647058826,
+   "median": 0.0032929648542263656,
+   "q90": 3.3469384304629073
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "compare": "rM_L0star",
+   "family": "F1",
+   "share_ge5": 0.4117647058823529,
+   "median": 0.001342256351904103,
+   "q90": 1.1282232670367676
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "compare": "rM_L0star",
+   "family": "F2",
+   "share_ge5": 0.35294117647058826,
+   "median": 0.01627635360191415,
+   "q90": 2.919032472963962
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "compare": "rL1_L2",
+   "family": "F1",
+   "share_ge5": 0.47058823529411764,
+   "median": 0.03602093383282212,
+   "q90": 0.22277312449645786
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "compare": "rL1_L2",
+   "family": "F2",
+   "share_ge5": 0.5294117647058824,
+   "median": 0.052226810349854214,
+   "q90": 0.37210658318154244
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "compare": "rM_L0",
+   "family": "F1",
+   "share_ge5": 0.5294117647058824,
+   "median": 0.06553415390246853,
+   "q90": 0.5516258409920886
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "compare": "rM_L0",
+   "family": "F2",
+   "share_ge5": 0.5882352941176471,
+   "median": 0.11016371852776397,
+   "q90": 3.642028835812516
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "compare": "rM_L0star",
+   "family": "F1",
+   "share_ge5": 0.5882352941176471,
+   "median": 0.06748309119609663,
+   "q90": 0.8218685765949938
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "compare": "rM_L0star",
+   "family": "F2",
+   "share_ge5": 0.5882352941176471,
+   "median": 0.11576459193727762,
+   "q90": 3.8794005693019207
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "compare": "rL1_L2",
+   "family": "F1",
+   "share_ge5": 0.47058823529411764,
+   "median": 0.045706468864744165,
+   "q90": 0.46399789615621856
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "compare": "rL1_L2",
+   "family": "F2",
+   "share_ge5": 0.47058823529411764,
+   "median": 0.04907294407991625,
+   "q90": 0.6938117367887494
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "compare": "rM_L0",
+   "family": "F1",
+   "share_ge5": 0.47058823529411764,
+   "median": 0.045160270221413557,
+   "q90": 0.3268963803882327
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "compare": "rM_L0",
+   "family": "F2",
+   "share_ge5": 0.47058823529411764,
+   "median": 0.0009215055468621003,
+   "q90": 3.3668799905637785
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "compare": "rM_L0star",
+   "family": "F1",
+   "share_ge5": 0.6470588235294118,
+   "median": 0.13511043600889905,
+   "q90": 0.7739189948180312
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "compare": "rM_L0star",
+   "family": "F2",
+   "share_ge5": 0.5882352941176471,
+   "median": 0.07247734812601081,
+   "q90": 3.9699003141918165
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "compare": "rL1_L2",
+   "family": "F1",
+   "share_ge5": 0.47058823529411764,
+   "median": 0.04325887273202067,
+   "q90": 0.39044663388769435
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "compare": "rL1_L2",
+   "family": "F2",
+   "share_ge5": 0.4117647058823529,
+   "median": 0.04325887273202067,
+   "q90": 0.7275749739121109
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "compare": "rM_L0",
+   "family": "F1",
+   "share_ge5": 0.058823529411764705,
+   "median": 0.0,
+   "q90": 0.028063467597647575
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "compare": "rM_L0",
+   "family": "F2",
+   "share_ge5": 0.11764705882352941,
+   "median": 0.0,
+   "q90": 0.06168095279881426
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "compare": "rM_L0star",
+   "family": "F1",
+   "share_ge5": 0.35294117647058826,
+   "median": 0.038212027661430614,
+   "q90": 0.37623331905873
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "compare": "rM_L0star",
+   "family": "F2",
+   "share_ge5": 0.35294117647058826,
+   "median": 0.03073158011273791,
+   "q90": 0.4555660959555564
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "compare": "rL1_L2",
+   "family": "F1",
+   "share_ge5": 0.4117647058823529,
+   "median": 0.00846484946129844,
+   "q90": 0.22820035134856104
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "compare": "rL1_L2",
+   "family": "F2",
+   "share_ge5": 0.4117647058823529,
+   "median": 0.0023063265599743143,
+   "q90": 0.303098649175481
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "compare": "rM_L0",
+   "family": "F1",
+   "share_ge5": 0.4117647058823529,
+   "median": 0.0005434884338764157,
+   "q90": 4.2666261901063205
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "compare": "rM_L0",
+   "family": "F2",
+   "share_ge5": 0.29411764705882354,
+   "median": 0.000540669803313909,
+   "q90": 9.479695319043731
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "compare": "rM_L0star",
+   "family": "F1",
+   "share_ge5": 0.35294117647058826,
+   "median": 0.002354346277457342,
+   "q90": 3.5171650791055047
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "compare": "rM_L0star",
+   "family": "F2",
+   "share_ge5": 0.29411764705882354,
+   "median": 0.005767620395356721,
+   "q90": 8.553632930052542
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "compare": "rL1_L2",
+   "family": "F1",
+   "share_ge5": 0.5294117647058824,
+   "median": 0.11596353743200893,
+   "q90": 0.6405815303256086
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "compare": "rL1_L2",
+   "family": "F2",
+   "share_ge5": 0.5882352941176471,
+   "median": 0.057812303894836825,
+   "q90": 1.026973238857842
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "compare": "rM_L0",
+   "family": "F1",
+   "share_ge5": 0.6470588235294118,
+   "median": 0.4975988771727433,
+   "q90": 2.9509295583885375
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "compare": "rM_L0",
+   "family": "F2",
+   "share_ge5": 0.6470588235294118,
+   "median": 0.5359589518315955,
+   "q90": 20.396117532718545
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "compare": "rM_L0star",
+   "family": "F1",
+   "share_ge5": 0.7058823529411765,
+   "median": 0.20475035803711927,
+   "q90": 3.0174397405852416
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "compare": "rM_L0star",
+   "family": "F2",
+   "share_ge5": 0.6470588235294118,
+   "median": 0.6661660966533343,
+   "q90": 19.985391600767024
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "compare": "rL1_L2",
+   "family": "F1",
+   "share_ge5": 0.5294117647058824,
+   "median": 0.05559189590986713,
+   "q90": 0.8438356900525518
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "compare": "rL1_L2",
+   "family": "F2",
+   "share_ge5": 0.5882352941176471,
+   "median": 0.057004298801719866,
+   "q90": 1.6338795873903116
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "compare": "rM_L0",
+   "family": "F1",
+   "share_ge5": 0.47058823529411764,
+   "median": 0.03956129077021564,
+   "q90": 1.6142299930383195
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "compare": "rM_L0",
+   "family": "F2",
+   "share_ge5": 0.47058823529411764,
+   "median": 0.03956129077021564,
+   "q90": 28.330539061078234
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "compare": "rM_L0star",
+   "family": "F1",
+   "share_ge5": 0.7058823529411765,
+   "median": 0.21796965326957563,
+   "q90": 2.541748344714822
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "compare": "rM_L0star",
+   "family": "F2",
+   "share_ge5": 0.6470588235294118,
+   "median": 0.29500916575168423,
+   "q90": 28.05658368719284
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "compare": "rL1_L2",
+   "family": "F1",
+   "share_ge5": 0.4117647058823529,
+   "median": 0.03162762737573477,
+   "q90": 0.8597563834924157
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "compare": "rL1_L2",
+   "family": "F2",
+   "share_ge5": 0.47058823529411764,
+   "median": 0.04713870916169105,
+   "q90": 2.180018223987385
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "compare": "rM_L0",
+   "family": "F1",
+   "share_ge5": 0.29411764705882354,
+   "median": 0.0,
+   "q90": 0.8410292052196124
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "compare": "rM_L0",
+   "family": "F2",
+   "share_ge5": 0.35294117647058826,
+   "median": 0.00020569759535171706,
+   "q90": 1.1250007148480017
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "compare": "rM_L0star",
+   "family": "F1",
+   "share_ge5": 0.6470588235294118,
+   "median": 0.20735597839951248,
+   "q90": 3.3457075204083235
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "compare": "rM_L0star",
+   "family": "F2",
+   "share_ge5": 0.6470588235294118,
+   "median": 0.21536646848489727,
+   "q90": 3.7559086686178835
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "compare": "rL1_L2",
+   "family": "F1",
+   "share_ge5": 0.47058823529411764,
+   "median": 0.01017123364501682,
+   "q90": 0.4572649672141873
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "compare": "rL1_L2",
+   "family": "F2",
+   "share_ge5": 0.47058823529411764,
+   "median": 0.01017123364501682,
+   "q90": 0.7526622917927119
+  }
+ ],
+ "energy": [
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "power": "E0",
+   "compare": "dE_L0",
+   "mean": 0.24303500992068705,
+   "median": 0.010843951232582806,
+   "saves": 0,
+   "costs": 12
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "power": "E0",
+   "compare": "dE_L0star",
+   "mean": 0.15357972354328256,
+   "median": 0.04959692640317172,
+   "saves": 2,
+   "costs": 14
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "power": "E1+0",
+   "compare": "dE_L0",
+   "mean": 0.00045021507153717615,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 1
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "power": "E1+0",
+   "compare": "dE_L0star",
+   "mean": 1.632919280123733,
+   "median": 0.36604417865648226,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "power": "E1+0.5",
+   "compare": "dE_L0",
+   "mean": 0.40880855506644687,
+   "median": 0.0003344873862670949,
+   "saves": 1,
+   "costs": 9
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "power": "E1+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.11060537004823648,
+   "median": 0.00187413307640031,
+   "saves": 2,
+   "costs": 11
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "power": "E1+1.26",
+   "compare": "dE_L0",
+   "mean": 0.5186858995908492,
+   "median": 0.0,
+   "saves": 1,
+   "costs": 8
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "power": "E1+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.13224251221215164,
+   "median": 0.010637340973801607,
+   "saves": 1,
+   "costs": 12
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "power": "E2+0",
+   "compare": "dE_L0",
+   "mean": 0.0002609867134263484,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 1
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "power": "E2+0",
+   "compare": "dE_L0star",
+   "mean": 0.9465925579855236,
+   "median": 0.21219340087888133,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "power": "E2+0.5",
+   "compare": "dE_L0",
+   "mean": 0.32252347515223634,
+   "median": 0.0012028276641164904,
+   "saves": 0,
+   "costs": 11
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "power": "E2+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.16345066741133482,
+   "median": 0.04345463197983285,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "power": "E2+1.26",
+   "compare": "dE_L0",
+   "mean": 0.3570628675189868,
+   "median": 0.00031558554327429866,
+   "saves": 0,
+   "costs": 9
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "power": "E2+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.09638508603592527,
+   "median": 0.004426050349374111,
+   "saves": 3,
+   "costs": 12
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "power": "E3+0",
+   "compare": "dE_L0",
+   "mean": 0.00021368347374663743,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 1
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "power": "E3+0",
+   "compare": "dE_L0star",
+   "mean": 0.7750248407574349,
+   "median": 0.17373383652615676,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "power": "E3+0.5",
+   "compare": "dE_L0",
+   "mean": 0.2748169293351856,
+   "median": 0.006992945809294698,
+   "saves": 1,
+   "costs": 11
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "power": "E3+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.12528427626430477,
+   "median": 0.03390064798778346,
+   "saves": 1,
+   "costs": 15
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "power": "E3+1.26",
+   "compare": "dE_L0",
+   "mean": 0.37610871381337163,
+   "median": 0.0003615036568329179,
+   "saves": 0,
+   "costs": 9
+  },
+  {
+   "plat": "2T",
+   "mbps": 10,
+   "power": "E3+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.09280910360958217,
+   "median": 0.0053700335606870235,
+   "saves": 3,
+   "costs": 12
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "power": "E0",
+   "compare": "dE_L0",
+   "mean": 0.0720440988632447,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 8
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "power": "E0",
+   "compare": "dE_L0star",
+   "mean": 0.11851903361777157,
+   "median": 0.03558727260420651,
+   "saves": 0,
+   "costs": 15
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "power": "E1+0",
+   "compare": "dE_L0",
+   "mean": 8.493646817613137e-05,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 1
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "power": "E1+0",
+   "compare": "dE_L0star",
+   "mean": 0.32132667565565853,
+   "median": 0.07320883573129651,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "power": "E1+0.5",
+   "compare": "dE_L0",
+   "mean": 0.17081677930337302,
+   "median": 0.0011255494965520612,
+   "saves": 0,
+   "costs": 11
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "power": "E1+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.1631519705181577,
+   "median": 0.04950166479237985,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "power": "E1+1.26",
+   "compare": "dE_L0",
+   "mean": 0.18358819173840396,
+   "median": 0.000275296881348425,
+   "saves": 0,
+   "costs": 9
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "power": "E1+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.11735007146155883,
+   "median": 0.008182698040553753,
+   "saves": 2,
+   "costs": 13
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "power": "E2+0",
+   "compare": "dE_L0",
+   "mean": 4.923711150682627e-05,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 1
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "power": "E2+0",
+   "compare": "dE_L0star",
+   "mean": 0.18627095874256963,
+   "median": 0.0424386801757763,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "power": "E2+0.5",
+   "compare": "dE_L0",
+   "mean": 0.05331700110649435,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 7
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "power": "E2+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.13733568647973185,
+   "median": 0.050865862141376714,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "power": "E2+1.26",
+   "compare": "dE_L0",
+   "mean": 0.16373550122549987,
+   "median": 0.001256829294764445,
+   "saves": 0,
+   "costs": 10
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "power": "E2+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.17562579553223898,
+   "median": 0.033196224200606035,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "power": "E3+0",
+   "compare": "dE_L0",
+   "mean": 4.031299864235593e-05,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 1
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "power": "E3+0",
+   "compare": "dE_L0star",
+   "mean": 0.15250977722075282,
+   "median": 0.03474676730523137,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "power": "E3+0.5",
+   "compare": "dE_L0",
+   "mean": 0.05772973921346543,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 8
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "power": "E3+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.1371842280032732,
+   "median": 0.05157686224929706,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "power": "E3+1.26",
+   "compare": "dE_L0",
+   "mean": 0.1665203028536086,
+   "median": 0.0017513933087059692,
+   "saves": 0,
+   "costs": 10
+  },
+  {
+   "plat": "2T",
+   "mbps": 50,
+   "power": "E3+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.16938134746389888,
+   "median": 0.03726099199081838,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "power": "E0",
+   "compare": "dE_L0",
+   "mean": 0.03240197769437936,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 7
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "power": "E0",
+   "compare": "dE_L0star",
+   "mean": 0.07033741157421841,
+   "median": 0.017793636302103254,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "power": "E1+0",
+   "compare": "dE_L0",
+   "mean": 3.7587140469819713e-05,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 1
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "power": "E1+0",
+   "compare": "dE_L0star",
+   "mean": 0.15729091594989597,
+   "median": 0.03370747178074363,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "power": "E1+0.5",
+   "compare": "dE_L0",
+   "mean": 0.1269788155033368,
+   "median": 0.001384015879260897,
+   "saves": 0,
+   "costs": 10
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "power": "E1+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.1456919564162169,
+   "median": 0.02269328892774039,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "power": "E1+1.26",
+   "compare": "dE_L0",
+   "mean": 0.2119735197625754,
+   "median": 0.028246879006888336,
+   "saves": 0,
+   "costs": 13
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "power": "E1+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.19887679632593394,
+   "median": 0.037661649946720985,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "power": "E2+0",
+   "compare": "dE_L0",
+   "mean": 2.178901791274806e-05,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 1
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "power": "E2+0",
+   "compare": "dE_L0star",
+   "mean": 0.09118050860763673,
+   "median": 0.019539999511636135,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "power": "E2+0.5",
+   "compare": "dE_L0",
+   "mean": 0.02070942950083395,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 6
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "power": "E2+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.08074087245881775,
+   "median": 0.029639713138637377,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "power": "E2+1.26",
+   "compare": "dE_L0",
+   "mean": 0.0567271434170981,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 8
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "power": "E2+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.11143920818512851,
+   "median": 0.03989433004167029,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "power": "E3+0",
+   "compare": "dE_L0",
+   "mean": 1.783980868603759e-05,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 1
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "power": "E3+0",
+   "compare": "dE_L0star",
+   "mean": 0.07465425178727877,
+   "median": 0.01599841968136174,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "power": "E3+0.5",
+   "compare": "dE_L0",
+   "mean": 0.024578562651593906,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 6
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "power": "E3+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.07806807838930115,
+   "median": 0.027197539434183945,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "power": "E3+1.26",
+   "compare": "dE_L0",
+   "mean": 0.06064039036435325,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 8
+  },
+  {
+   "plat": "2T",
+   "mbps": 100,
+   "power": "E3+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.11920288631719578,
+   "median": 0.04259460971971037,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "power": "E0",
+   "compare": "dE_L0",
+   "mean": 0.004031540295710084,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 5
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "power": "E0",
+   "compare": "dE_L0star",
+   "mean": 0.0207712739687252,
+   "median": 0.003558727260420653,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "power": "E1+0",
+   "compare": "dE_L0",
+   "mean": 0.0,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 0
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "power": "E1+0",
+   "compare": "dE_L0star",
+   "mean": 0.028043018777666268,
+   "median": 0.004303942151829207,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "power": "E1+0.5",
+   "compare": "dE_L0",
+   "mean": 0.008102497909856482,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 6
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "power": "E1+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.028484052687985713,
+   "median": 0.008223413468206571,
+   "saves": 1,
+   "costs": 16
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "power": "E1+1.26",
+   "compare": "dE_L0",
+   "mean": 0.039185775580591956,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 8
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "power": "E1+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.059807799925246846,
+   "median": 0.012031041709127888,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "power": "E2+0",
+   "compare": "dE_L0",
+   "mean": 0.0,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 0
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "power": "E2+0",
+   "compare": "dE_L0star",
+   "mean": 0.016256353392052378,
+   "median": 0.0024949669346870777,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "power": "E2+0.5",
+   "compare": "dE_L0",
+   "mean": 0.0021646552279462007,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 5
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "power": "E2+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.025897594362992434,
+   "median": 0.005927942627727475,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "power": "E2+1.26",
+   "compare": "dE_L0",
+   "mean": 0.008856754248382552,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 6
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "power": "E2+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.034255846356598674,
+   "median": 0.00848773603515524,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "power": "E3+0",
+   "compare": "dE_L0",
+   "mean": 0.0,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 0
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "power": "E3+0",
+   "compare": "dE_L0star",
+   "mean": 0.013309926845172453,
+   "median": 0.0020427599339741336,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "power": "E3+0.5",
+   "compare": "dE_L0",
+   "mean": 0.002646377502656814,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 5
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "power": "E3+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.02576636940043528,
+   "median": 0.005646349687100095,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "power": "E3+1.26",
+   "compare": "dE_L0",
+   "mean": 0.01101623566833277,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 6
+  },
+  {
+   "plat": "2T",
+   "mbps": 500,
+   "power": "E3+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.03817505124480844,
+   "median": 0.008947292581097072,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "power": "E0",
+   "compare": "dE_L0",
+   "mean": 0.24303500992068705,
+   "median": 0.010843951232582806,
+   "saves": 0,
+   "costs": 12
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "power": "E0",
+   "compare": "dE_L0star",
+   "mean": 0.15357972354328253,
+   "median": 0.04959692640317172,
+   "saves": 2,
+   "costs": 14
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "power": "E1+0",
+   "compare": "dE_L0",
+   "mean": 0.004594763427375431,
+   "median": 0.0005100249657220375,
+   "saves": 0,
+   "costs": 13
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "power": "E1+0",
+   "compare": "dE_L0star",
+   "mean": 1.599406114732302,
+   "median": 0.3732511165431335,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "power": "E1+0.5",
+   "compare": "dE_L0",
+   "mean": 0.41607811046848114,
+   "median": 0.0002758085962989461,
+   "saves": 1,
+   "costs": 9
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "power": "E1+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.12146947255657636,
+   "median": 0.00187413307640031,
+   "saves": 2,
+   "costs": 11
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "power": "E1+1.26",
+   "compare": "dE_L0",
+   "mean": 0.5260222513206512,
+   "median": 0.0,
+   "saves": 1,
+   "costs": 8
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "power": "E1+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.1439942445939797,
+   "median": 0.011406778426511308,
+   "saves": 1,
+   "costs": 12
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "power": "E2+0",
+   "compare": "dE_L0",
+   "mean": 0.0026635541137882478,
+   "median": 0.00029565811538627683,
+   "saves": 0,
+   "costs": 13
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "power": "E2+0",
+   "compare": "dE_L0star",
+   "mean": 0.9271651966087487,
+   "median": 0.21637121533205564,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "power": "E2+0.5",
+   "compare": "dE_L0",
+   "mean": 0.32807161273421576,
+   "median": 0.004177814453174201,
+   "saves": 0,
+   "costs": 12
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "power": "E2+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.17044237306765947,
+   "median": 0.04491410161994025,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "power": "E2+1.26",
+   "compare": "dE_L0",
+   "mean": 0.3605594316785427,
+   "median": 0.0002815698349832402,
+   "saves": 0,
+   "costs": 9
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "power": "E2+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.10412454541728007,
+   "median": 0.004254285635994591,
+   "saves": 3,
+   "costs": 12
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "power": "E3+0",
+   "compare": "dE_L0",
+   "mean": 0.002180791075814781,
+   "median": 0.0002420707640925936,
+   "saves": 0,
+   "costs": 13
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "power": "E3+0",
+   "compare": "dE_L0star",
+   "mean": 0.7591186438088611,
+   "median": 0.1771544317484309,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "power": "E3+0.5",
+   "compare": "dE_L0",
+   "mean": 0.2807595533818356,
+   "median": 0.0056772683279737975,
+   "saves": 1,
+   "costs": 11
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "power": "E3+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.1327999789868645,
+   "median": 0.03373366345180038,
+   "saves": 1,
+   "costs": 15
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "power": "E3+1.26",
+   "compare": "dE_L0",
+   "mean": 0.3792004182937122,
+   "median": 0.00033365321719122345,
+   "saves": 0,
+   "costs": 9
+  },
+  {
+   "plat": "3T",
+   "mbps": 10,
+   "power": "E3+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.0988179006334144,
+   "median": 0.005229400805325023,
+   "saves": 3,
+   "costs": 12
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "power": "E0",
+   "compare": "dE_L0",
+   "mean": 0.0720440988632447,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 8
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "power": "E0",
+   "compare": "dE_L0star",
+   "mean": 0.11851903361777157,
+   "median": 0.03558727260420651,
+   "saves": 0,
+   "costs": 15
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "power": "E1+0",
+   "compare": "dE_L0",
+   "mean": 0.002471899762906721,
+   "median": 0.0009349770871283775,
+   "saves": 0,
+   "costs": 13
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "power": "E1+0",
+   "compare": "dE_L0star",
+   "mean": 0.32046223667614676,
+   "median": 0.08016873257945979,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "power": "E1+0.5",
+   "compare": "dE_L0",
+   "mean": 0.18081296696178187,
+   "median": 0.007206937886651095,
+   "saves": 0,
+   "costs": 13
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "power": "E1+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.17587869202558315,
+   "median": 0.051305742890595106,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "power": "E1+1.26",
+   "compare": "dE_L0",
+   "mean": 0.1920313893754486,
+   "median": 0.00013832528774982984,
+   "saves": 0,
+   "costs": 10
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "power": "E1+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.13064698271483854,
+   "median": 0.008874324479302798,
+   "saves": 2,
+   "costs": 13
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "power": "E2+0",
+   "compare": "dE_L0",
+   "mean": 0.0014329440212601243,
+   "median": 0.0005420000629153146,
+   "saves": 0,
+   "costs": 13
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "power": "E2+0",
+   "compare": "dE_L0star",
+   "mean": 0.18576984915632214,
+   "median": 0.04647328656508847,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "power": "E2+0.5",
+   "compare": "dE_L0",
+   "mean": 0.05607422628878892,
+   "median": 0.0012263861108585512,
+   "saves": 0,
+   "costs": 12
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "power": "E2+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.14159306610195335,
+   "median": 0.0562296794006533,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "power": "E2+1.26",
+   "compare": "dE_L0",
+   "mean": 0.16699419460057446,
+   "median": 0.004177814453174201,
+   "saves": 0,
+   "costs": 13
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "power": "E2+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.18359454693382346,
+   "median": 0.037626913154137714,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "power": "E3+0",
+   "compare": "dE_L0",
+   "mean": 0.0011732262233868436,
+   "median": 0.0004437638019734842,
+   "saves": 0,
+   "costs": 13
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "power": "E3+0",
+   "compare": "dE_L0star",
+   "mean": 0.15209949259089056,
+   "median": 0.038050110594819574,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "power": "E3+0.5",
+   "compare": "dE_L0",
+   "mean": 0.060196458714395336,
+   "median": 0.002072436543452543,
+   "saves": 0,
+   "costs": 12
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "power": "E3+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.14103126152777418,
+   "median": 0.05596850000532343,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "power": "E3+1.26",
+   "compare": "dE_L0",
+   "mean": 0.1703735698870704,
+   "median": 0.0034205952222740705,
+   "saves": 0,
+   "costs": 13
+  },
+  {
+   "plat": "3T",
+   "mbps": 50,
+   "power": "E3+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.1742096993835825,
+   "median": 0.040296683928013784,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "power": "E0",
+   "compare": "dE_L0",
+   "mean": 0.03240197769437936,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 7
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "power": "E0",
+   "compare": "dE_L0star",
+   "mean": 0.07033741157421841,
+   "median": 0.017793636302103254,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "power": "E1+0",
+   "compare": "dE_L0",
+   "mean": 0.0018696977890175696,
+   "median": 0.0009656544087833141,
+   "saves": 0,
+   "costs": 12
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "power": "E1+0",
+   "compare": "dE_L0star",
+   "mean": 0.16058172747853994,
+   "median": 0.04056225968261146,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "power": "E1+0.5",
+   "compare": "dE_L0",
+   "mean": 0.1283192690320505,
+   "median": 0.003570278868765452,
+   "saves": 0,
+   "costs": 13
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "power": "E1+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.15260991379050637,
+   "median": 0.025885153552966833,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "power": "E1+1.26",
+   "compare": "dE_L0",
+   "mean": 0.2223474942031172,
+   "median": 0.03055019500385542,
+   "saves": 0,
+   "costs": 14
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "power": "E1+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.21516152784603482,
+   "median": 0.03866669965443386,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "power": "E2+0",
+   "compare": "dE_L0",
+   "mean": 0.0010838515009951475,
+   "median": 0.0005597835043450109,
+   "saves": 0,
+   "costs": 12
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "power": "E2+0",
+   "compare": "dE_L0star",
+   "mean": 0.09308817038900251,
+   "median": 0.023513674936661184,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "power": "E2+0.5",
+   "compare": "dE_L0",
+   "mean": 0.021718089699033098,
+   "median": 0.0005603368073895191,
+   "saves": 0,
+   "costs": 12
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "power": "E2+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.08394391268417126,
+   "median": 0.03381752759181164,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "power": "E2+1.26",
+   "compare": "dE_L0",
+   "mean": 0.05948569448428508,
+   "median": 0.002531213073134777,
+   "saves": 0,
+   "costs": 12
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "power": "E2+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.11800110017845131,
+   "median": 0.04480257573588112,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "power": "E3+0",
+   "compare": "dE_L0",
+   "mean": 0.0008874059170200223,
+   "median": 0.0004583240356726568,
+   "saves": 0,
+   "costs": 12
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "power": "E3+0",
+   "compare": "dE_L0star",
+   "mean": 0.07621615427198505,
+   "median": 0.01925187560336453,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "power": "E3+0.5",
+   "compare": "dE_L0",
+   "mean": 0.025963265250558226,
+   "median": 0.00045903753924980586,
+   "saves": 0,
+   "costs": 12
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "power": "E3+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.08099746379527197,
+   "median": 0.03165234365777458,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "power": "E3+1.26",
+   "compare": "dE_L0",
+   "mean": 0.062423276569222697,
+   "median": 0.002072436543452543,
+   "saves": 0,
+   "costs": 12
+  },
+  {
+   "plat": "3T",
+   "mbps": 100,
+   "power": "E3+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.12351420769626686,
+   "median": 0.0317206054233595,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "power": "E0",
+   "compare": "dE_L0",
+   "mean": 0.004031540295710084,
+   "median": 0.0,
+   "saves": 0,
+   "costs": 5
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "power": "E0",
+   "compare": "dE_L0star",
+   "mean": 0.0207712739687252,
+   "median": 0.003558727260420653,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "power": "E1+0",
+   "compare": "dE_L0",
+   "mean": 0.0009937373387761113,
+   "median": 0.0,
+   "saves": 2,
+   "costs": 7
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "power": "E1+0",
+   "compare": "dE_L0star",
+   "mean": 0.03232874359657578,
+   "median": 0.007320883573129636,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "power": "E1+0.5",
+   "compare": "dE_L0",
+   "mean": 0.009500109460223762,
+   "median": 0.0,
+   "saves": 1,
+   "costs": 8
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "power": "E1+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.032221161268058116,
+   "median": 0.010574609605631707,
+   "saves": 1,
+   "costs": 16
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "power": "E1+1.26",
+   "compare": "dE_L0",
+   "mean": 0.05025922035355443,
+   "median": 0.00012903808459459266,
+   "saves": 0,
+   "costs": 10
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "power": "E1+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.07255404592037265,
+   "median": 0.015520273175034845,
+   "saves": 0,
+   "costs": 16
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "power": "E2+0",
+   "compare": "dE_L0",
+   "mean": 0.000576062994005759,
+   "median": 0.0,
+   "saves": 1,
+   "costs": 7
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "power": "E2+0",
+   "compare": "dE_L0star",
+   "mean": 0.01874075985876163,
+   "median": 0.004243868017577625,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "power": "E2+0.5",
+   "compare": "dE_L0",
+   "mean": 0.0029248660419963083,
+   "median": 0.0,
+   "saves": 1,
+   "costs": 8
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "power": "E2+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.028311802338103622,
+   "median": 0.005927942627727475,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "power": "E2+1.26",
+   "compare": "dE_L0",
+   "mean": 0.009809199553613444,
+   "median": 0.0,
+   "saves": 1,
+   "costs": 8
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "power": "E2+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.036826885134397594,
+   "median": 0.008487736035155258,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "power": "E3+0",
+   "compare": "dE_L0",
+   "mean": 0.0004716529053912047,
+   "median": 0.0,
+   "saves": 1,
+   "costs": 7
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "power": "E3+0",
+   "compare": "dE_L0star",
+   "mean": 0.01534404037162543,
+   "median": 0.0034746767305231362,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "power": "E3+0.5",
+   "compare": "dE_L0",
+   "mean": 0.0032688018605612577,
+   "median": 0.0,
+   "saves": 1,
+   "costs": 8
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "power": "E3+0.5",
+   "compare": "dE_L0star",
+   "mean": 0.02774300774993569,
+   "median": 0.005646349687100095,
+   "saves": 0,
+   "costs": 17
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "power": "E3+1.26",
+   "compare": "dE_L0",
+   "mean": 0.01163151617437616,
+   "median": 0.0,
+   "saves": 1,
+   "costs": 8
+  },
+  {
+   "plat": "3T",
+   "mbps": 500,
+   "power": "E3+1.26",
+   "compare": "dE_L0star",
+   "mean": 0.04019318427051833,
+   "median": 0.008947292581097072,
+   "saves": 0,
+   "costs": 16
+  }
+ ],
+ "sensitivity": {
+  "with three near-complete applications": {
+   "P1_count": 10,
+   "n_apps": 20,
+   "positives": 41,
+   "negatives": 39,
+   "miss": 0.07317073170731707,
+   "specificity": 0.5384615384615384,
+   "J": 0.46529080675422135,
+   "perm_p": 0.0002,
+   "miss_lo": 0.0,
+   "miss_hi": 0.18604651162790697,
+   "specificity_lo": 0.34375,
+   "specificity_hi": 0.6875,
+   "J_lo": 0.27320547913562715,
+   "J_hi": 0.625,
+   "a_perm": true,
+   "b_miss": true,
+   "c_spec": true,
+   "pass": true
+  },
+  "without applications under 10 tasks": {
+   "P1_count": 7,
+   "n_apps": 12,
+   "positives": 25,
+   "negatives": 23,
+   "miss": 0.08,
+   "specificity": 0.4782608695652174,
+   "J": 0.3982608695652174,
+   "perm_p": 0.0214,
+   "miss_lo": 0.0,
+   "miss_hi": 0.2608695652173913,
+   "specificity_lo": 0.2,
+   "specificity_hi": 0.6562723214285711,
+   "J_lo": 0.13736311514572389,
+   "J_hi": 0.6,
+   "a_perm": true,
+   "b_miss": true,
+   "c_spec": false,
+   "pass": false
+  },
+  "biomedical only": {
+   "P1_count": 7,
+   "n_apps": 15,
+   "positives": 26,
+   "negatives": 34,
+   "miss": 0.07692307692307693,
+   "specificity": 0.5588235294117647,
+   "J": 0.4819004524886878,
+   "perm_p": 0.0029,
+   "miss_lo": 0.0,
+   "miss_hi": 0.25,
+   "specificity_lo": 0.3448275862068966,
+   "specificity_hi": 0.720962532299741,
+   "J_lo": 0.26666666666666666,
+   "J_hi": 0.6722488038277512,
+   "a_perm": true,
+   "b_miss": true,
+   "c_spec": true,
+   "pass": true
+  },
+  "other domains only": {
+   "P1_count": 1,
+   "n_apps": 2,
+   "positives": 5,
+   "negatives": 3,
+   "miss": 0.0,
+   "specificity": 0.3333333333333333,
+   "J": 0.3333333333333333,
+   "perm_p": 0.5052,
+   "miss_lo": 0.0,
+   "miss_hi": 0.0,
+   "specificity_lo": 0.3333333333333333,
+   "specificity_hi": 0.3333333333333333,
+   "J_lo": 0.3333333333333333,
+   "J_hi": 0.3333333333333333,
+   "a_perm": false,
+   "b_miss": true,
+   "c_spec": false,
+   "pass": false
+  },
+  "loss threshold 2%": {
+   "P1_count": 10,
+   "n_apps": 17,
+   "positives": 33,
+   "negatives": 35,
+   "miss": 0.06060606060606061,
+   "specificity": 0.5714285714285714,
+   "J": 0.5108225108225108,
+   "perm_p": 0.0004,
+   "miss_lo": 0.0,
+   "miss_hi": 0.2,
+   "specificity_lo": 0.36666666666666664,
+   "specificity_hi": 0.7241379310344828,
+   "J_lo": 0.30697674418604654,
+   "J_hi": 0.6785882749326143,
+   "a_perm": true,
+   "b_miss": true,
+   "c_spec": true,
+   "pass": true
+  },
+  "loss threshold 10%": {
+   "P1_count": 7,
+   "n_apps": 17,
+   "positives": 27,
+   "negatives": 41,
+   "miss": 0.07407407407407407,
+   "specificity": 0.4878048780487805,
+   "J": 0.4137308039747064,
+   "perm_p": 0.0107,
+   "miss_lo": 0.0,
+   "miss_hi": 0.24242424242424243,
+   "specificity_lo": 0.27906976744186046,
+   "specificity_hi": 0.6744186046511628,
+   "J_lo": 0.18749861847922192,
+   "J_hi": 0.623342175066313,
+   "a_perm": true,
+   "b_miss": true,
+   "c_spec": false,
+   "pass": false
+  },
+  "1 Gbps": {
+   "P1_count": 5,
+   "n_apps": 17,
+   "positives": 5,
+   "negatives": 12,
+   "miss": 0.0,
+   "specificity": 0.8333333333333334,
+   "J": 0.8333333333333334,
+   "perm_p": 0.0037,
+   "miss_lo": 0.0,
+   "miss_hi": 0.0,
+   "specificity_lo": 0.6,
+   "specificity_hi": 1.0,
+   "J_lo": 0.6,
+   "J_hi": 1.0,
+   "a_perm": true,
+   "b_miss": true,
+   "c_spec": true,
+   "pass": true
+  },
+  "L0 uses largest input": {
+   "P1_count": 8,
+   "n_apps": 17,
+   "positives": 28,
+   "negatives": 40,
+   "miss": 0.07142857142857142,
+   "specificity": 0.5,
+   "J": 0.4285714285714286,
+   "perm_p": 0.004,
+   "miss_lo": 0.0,
+   "miss_hi": 0.24,
+   "specificity_lo": 0.29785796434732603,
+   "specificity_hi": 0.6756756756756757,
+   "J_lo": 0.2087719298245614,
+   "J_hi": 0.623342175066313,
+   "a_perm": true,
+   "b_miss": true,
+   "c_spec": true,
+   "pass": true
+  },
+  "cloud-cloud 1 Gbps": {
+   "P1_count": 9,
+   "n_apps": 17,
+   "positives": 31,
+   "negatives": 37,
+   "miss": 0.06451612903225806,
+   "specificity": 0.5405405405405406,
+   "J": 0.4760244115082825,
+   "perm_p": 0.0011,
+   "miss_lo": 0.0,
+   "miss_hi": 0.21052631578947367,
+   "specificity_lo": 0.3333333333333333,
+   "specificity_hi": 0.6956521739130435,
+   "J_lo": 0.2728093947606143,
+   "J_hi": 0.65,
+   "a_perm": true,
+   "b_miss": true,
+   "c_spec": true,
+   "pass": true
+  },
+  "up 52, down 497 Mbps": {
+   "P1_count": 9,
+   "n_apps": 17,
+   "positives": 9,
+   "negatives": 8,
+   "miss": 0.1111111111111111,
+   "specificity": 0.625,
+   "J": 0.5138888888888888,
+   "perm_p": 0.0455,
+   "miss_lo": 0.0,
+   "miss_hi": 0.375,
+   "specificity_lo": 0.25,
+   "specificity_hi": 1.0,
+   "J_lo": 0.07575757575757575,
+   "J_hi": 0.9,
+   "a_perm": true,
+   "b_miss": true,
+   "c_spec": true,
+   "pass": true
+  }
+ }
+}
